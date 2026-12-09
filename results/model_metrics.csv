@@ -1,0 +1,4 @@
+model,cv_macro_f1,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_weighted_f1,best_parameters
+Random Forest,0.5009323770467247,0.6105845181674565,0.5875982787962454,0.6432673368596827,0.5889404352014657,0.5982819745236286,"{'model__max_depth': None, 'model__min_samples_leaf': 4, 'model__n_estimators': 100}"
+Extra Trees,0.3847005619812585,0.590047393364929,0.6040098915024545,0.4372493159564862,0.4540088467989762,0.5496713146317411,"{'model__max_depth': None, 'model__min_samples_leaf': 2, 'model__n_estimators': 100}"
+Most-frequent baseline,,0.2551342812006319,0.018223877228616566,0.07142857142857142,0.029038928346669067,0.10372356554789694,reference baseline
